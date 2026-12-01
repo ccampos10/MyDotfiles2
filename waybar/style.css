@@ -21,6 +21,7 @@ window#waybar {
     /* transition-duration: .5s; */
 
     background-color: @bar-bg;
+    color: rgba(255,255,255,1);
     border-radius: 20px;
 }
 
@@ -42,7 +43,7 @@ window#waybar.hidden {
 }
 
 #custom-div {
-    font-size: 29px;
+    font-size: 30px;
     color: @block-bg;
     background-color: @green;
     /* border-top: 2px solid @green; */
@@ -72,7 +73,7 @@ window#waybar.hidden {
     /* border-left: none; */
 }
 #custom-inter_div {
-    font-size: 29px;
+    font-size: 30px;
     color: @green;
     background-color: @block-bg;
     /* border-top: 2px solid @green; */

@@ -5,7 +5,7 @@ Paquetes instalados:
 	alacritty -> terminal
 	neovim -> editor de texto
 	lazy-vim -> gestor de plugins de neovim, descargado directamente de github
-	zsh -> shel
+	zsh -> shell
 	oh my zsh
 	starship -> prompt
 	neofetch
